@@ -1,6 +1,7 @@
-# Koushik Chowdary | Data Scientist & Automation Engineer Portfolio
+# Koushik Chowdary Portfolio
 
-A modern, dark-themed, performance-optimized portfolio website built with React, Three.js, and Tailwind CSS.
+This is the portfolio website for Koushik Chowdary, a Data Scientist & Automation Engineer.
+Built with React, TypeScript, Tailwind CSS, Framer Motion, and Three.js.
 
 ## 🚀 Tech Stack
 
